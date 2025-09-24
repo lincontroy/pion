@@ -367,7 +367,21 @@ document.addEventListener('DOMContentLoaded', function() {
                     </p>
                     <div class="d-flex justify-content-center gap-3">
                         <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
-                        <a href="{{ route('admin.wallet.deposit') }}" class="btn btn-primary">Top Up Wallet</a>
+                        <a href="#" id="topup-wallet" class="btn btn-primary">Top Up Wallet</a>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script>
+document.getElementById('topup-wallet').addEventListener('click', function(e) {
+    e.preventDefault();
+    Swal.fire({
+        title: '⚠️ Contact Admin',
+        text: 'Please contact the administrator to top up your wallet.',
+        icon: 'warning',
+        confirmButtonText: 'OK'
+    });
+});
+</script>
+
                     </div>
                 </div>
             </div>
